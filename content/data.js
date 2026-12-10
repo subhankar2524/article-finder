@@ -1,5 +1,71 @@
 export const data = [
   {
+    "date": "2026-12-10",
+    "topic": "Opening remarks - Inaugural Macro-Finance Conference",
+    "topicTag": "Economy",
+    "source": "BIS Central Bank Speeches",
+    "url": "https://www.bis.org/speeches/20261210-opening-remarks-inaugural-macro-finance-conference",
+    "wordCount": 1718,
+    "passage": "Opening remarks by Mr Howard Lee, Deputy Chief Executive of the Hong Kong Monetary Authority, at the Inaugural Macro-Finance Conference, organised by the Hong Kong University of Science and Technology and the Institute for Financial Research, Hong Kong, 4 December 2026. Professor Lou [Dong], Professor Lin [Xiaoji], Professor [Thomas J.] Sargent, Professor [Darrell] Duffie, distinguished guests, ladies and gentlemen, good morning. My congratulations to the Hong Kong University of Science and Technology and the Institute for Financial Research on the inauguration of the Center for Macro-Finance, and a warm welcome to all the scholars joining us today, especially those who have travelled from other places. Today’s conference brings together diverse perspectives on macro-finance, from monetary policy to international finance. Underpinning these discussions is a fundamental question: what is the interplay between financial markets and the real economy, especially during times of stress? For the Hong Kong Monetary Authority (HKMA), this question lies at the heart of our mandate: to maintain the stability of Hong Kong’s currency and financial systems, thereby ensuring that finance effectively supports productive economic activity. Macro-finance highlights the multiple channels through which the financial system interacts with businesses and households, including the cost and availability of credit, the health of bank balance sheets, information flows, and market functioning. These subjects are very familiar to colleagues in this hall, and will be addressed in more detail in the sessions that follow. In the next few minutes, I would like to share with you some unique aspects of the HKMA’s work in these areas given our specific monetary regime and financial system, and our ongoing efforts in building the next generation of financial infrastructure. Today I will try to organise my discussion around three aspects of the HKMA’s work to support the real economy: trusted money, resilient financial institutions and effective financial infrastructure. I will touch upon how these three aspects interact in Hong Kong and globally, and highlight some open questions I hope this conference will help us explore. Trusted money, resilient institutions and effective infrastructure Let me start with trusted money. For more than four decades, monetary stability in Hong Kong has been anchored by our Linked Exchange Rate System, targeting stable exchange rates against the US dollar within a narrow band. As a small, open economy and an international financial centre, Hong Kong relies on exchange rate stability and the free flow of capital to facilitate trade and investment. Our rule-based Currency Board and fully backed monetary base provide that anchor. Under this regime, local interest rates broadly track US rates, meaning they may not always align with Hong Kong’s specific credit or business cycles. Without the leeway of adjusting our external competitiveness through the exchange rate, our resilience depends on a highly flexible real sector: one where businesses can adapt swiftly to external shocks, and capital, goods, and talent flow freely to their most productive uses. This flexibility is reinforced by substantial fiscal buffers. Despite significant expenditures arising from pandemic relieves and recent infrastructure investments, the government debt-to-GDP ratio remains at a prudent 14.4 per cent this fiscal year. 1 This low leverage provides us with critical fiscal space to invest in the future, like the Northern Metropolis that would include a new university town and vast infrastructure for new industries in innovation and technology. This is a buffer that may not be available in all jurisdictions, but is critical for boosting our secular growth potential. That brings me to the second aspect: resilient financial institutions. Strong banks and orderly markets that intermediate capital flows and cushion external shocks are equally essential to ensure that global monetary shifts do not translate into local instability. In the absence of the interest rate monetary tool, the HKMA has actively used countercyclical macroprudential policies for many decades, tightening lending limits and capital requirements in upswings to contain systemic risks, and easing them in downturns to support the economy. Notably, prudent mortgage loan-to-value caps introduced before 1997 enabled our banks to survive a 65 per cent drop in home prices over the 18 months after the Asian Financial Crisis, without a single bank failure. In fact, this highlights the importance of building buffers across borrowers and banks in good times, to help break the feedback loop of fire sales and collapsing asset prices. We are fortunate that Hong Kong’s banks entered the recent period of global interest rate volatility and local property market adjustment from a position of strength. Their total capital ratio stood at around three times the international minimum. As a result, they have remained resilient, absorbing shocks with manageable credit risk while continuing to support the real economy. Resilient financial institutions are only the starting point. For finance to reach productive uses, capital and information must be able to move across the financial system without encountering bottlenecks. This brings me to my third point about financial infrastructure. Historically, central banks have operated core market infrastructures, such as large value payment systems to support interbank money flows, or securities clearing and settlement platforms to ensure effective monetary transmission through bond and interbank markets. Yet these are only the first links in a broader chain. A system-wide perspective requires us to consider how liquidity circulates across markets and how credit reaches productive borrowers. Recognising interoperable infrastructure as a vital public good, the HKMA has taken on an evolving role in the digital age by building shared platforms that enhance the flow of information and liquidity across an augmented financial system. On information, when banks lack reliable data on smaller borrowers, they rely heavily on physical collateral. As a result, small businesses’ access to credit may depend more on property values than their business fundamentals. To narrow this information gap, we built the Commercial Data Interchange, or CDI, enabling small and medium-sized enterprises to efficiently share verifiable commercial and cargo data across different platforms with lending banks on a consent basis. A study carried out by the HKMA, exploring about 80,000 SME loans, shows 2 that banks using CDI managed to lower borrowing costs by an average of 36 basis points and required roughly one fifth fewer collateral items. Importantly, some small businesses were able to obtain bank credit for the very first time, using their own payment or invoicing data authenticated by third parties. On liquidity, conventional operating hours and fragmented ledgers often tie up cash and collateral while trades clear. By recording transactions in real time, tokenisation opens the door to the instantaneous settlement of payments and asset transfers. But without harmonisation and interoperability, tokenisation may potentially fragment liquidity across different payment rails and asset platforms. That is exactly why we launched Project Ensemble in 2024, together with the industry and academia, to develop standards and interconnection layers for tokenised payments and assets. Using central bank digital currency (CBDC) as an anchor we are already supporting interoperability between fiat money, tokenised deposits and regulated stablecoins. It is also supporting multiple digital asset platforms, including one that is operated by us. Hong Kong has already issued about half of all digital bonds in the world so far this year, and very soon we will also be issuing digital HKMA Bills and offering repo and liquidity support that mirrors the traditional financial system. Our work in Hong Kong is one response to the evolving financial markets. A broader policy question that the Center may consider is: as technology reshapes how money and assets are issued and traded, how should we adapt our infrastructure to capture the gains in efficiency and transparency while preserving interoperability and liquidity, as well as sound market functioning? Beyond tokenisation, artificial intelligence (A.I.) is a pivotal development that has the potential to change economies and financial systems in profound ways. However, there are fundamental macro-financial open questions that we need to answer: First, A.I. investments are lifting spending today while A.I.’s effects on productivity and labour market remain uncertain. How is this uncertainty going to reshape household balance sheets and asset valuations in the medium to long run? Second, as algorithmic pricing accelerates cost pass-through and shifts how credit is intermediated, will inflation become harder to forecast, therefore making the timing of policy decisions more difficult? Third, how is the notion of systematic risk changing when financial institutions depend on a few shared and interconnected service providers? Although these questions remain open, we need to prepare now. That is why we are pairing our strategy for responsible A.I. adoption in banking with work to strengthen cyber, operational, and quantum resilience. Together with next-generation data and payment infrastructure and tokenisation, these efforts form the four pillars of our Fintech 2030 strategy, aimed at keeping financial institutions and infrastructure resilient and anchored to the real economy. A shared research agenda Ladies and gentlemen, central banks and academia can complement one another. Many of the policy questions we face today sit in your field of research: answering these questions well requires both market insights and rigorous academic research. The HKMA has learned a great deal from working with scholars over the years. For example, our research affiliate, the Hong Kong Institute for Monetary and Financial Research, has fostered close exchanges with local and international scholars for more than 25 years. More recently, our CBDC Expert Group has brought academic perspectives directly into our work on digital money. The launch of the Center for Macro-Finance strengthens this intellectual community. Based here in Hong Kong, the Center is well placed to serve as an enduring bridge between leading researchers worldwide and the fast-evolving economies of Asia, especially China, generating research that is grounded in the realities of our region and relevant across the globe. Ultimately, our shared agenda is to understand how finance can best support productive activity and remain dependable under stress. We look forward to learning and working with you to find suitable answers to these important questions. Congratulations once again and I wish the Center every success, and all of you a fruitful conference. Thank you. 1 Government of the Hong Kong Special Administrative Region. (2026). The 2026–27 Budget. 2 Hong Kong Monetary Authority (2026). Assessing the Effects of Commercial Data Interchange on Loan to Small and Medium-sized Enterprises in Hong Kong. Research Memorandum 01/2026. The views expressed in this speech are those of the speaker and do not necessarily reflect those of the BIS.",
+    "questions": [
+      {
+        "type": "Main Idea",
+        "question": "What is the central theme of the passage?",
+        "options": [
+          "Economic policy shift",
+          "Sports event outcome",
+          "Entertainment awards",
+          "Weather updates"
+        ],
+        "answer": "Economic policy shift"
+      },
+      {
+        "type": "Factual Detail",
+        "question": "Which key fact is emphasized in the passage?",
+        "options": [
+          "A primary factual detail",
+          "A celebrity rumor",
+          "A fictional claim",
+          "An unrelated anecdote"
+        ],
+        "answer": "A primary factual detail"
+      },
+      {
+        "type": "Inference",
+        "question": "What is a major cause or factor discussed?",
+        "options": [
+          "A contributing factor",
+          "A minor coincidence",
+          "A sports strategy",
+          "A film review"
+        ],
+        "answer": "A contributing factor"
+      },
+      {
+        "type": "Factual Detail",
+        "question": "What is a significant consequence mentioned?",
+        "options": [
+          "A notable outcome",
+          "A fashion trend",
+          "A travel tip",
+          "A food recipe"
+        ],
+        "answer": "A notable outcome"
+      },
+      {
+        "type": "Inference",
+        "question": "What inference can be drawn from the passage?",
+        "options": [
+          "A logical inference",
+          "A movie spoiler",
+          "A sports forecast",
+          "A personal opinion"
+        ],
+        "answer": "A logical inference"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "topic": "MSMEs as Catalysts for Building a Resilient and Inclusive Economy – Address by Shri Sanjay Malhotra, Governor at the SME Finance & Investment Summit on November 27, 2026 - ",
     "topicTag": "Banking & Finance",
